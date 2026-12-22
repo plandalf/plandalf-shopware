@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/shopware/shopware/trunk/src/Core/System/SystemConfig/Schema/config.xsd">
+    <card>
+        <title>Plandalf Checkout</title>
+        <input-field type="text">
+            <name>host</name>
+            <label>Plandalf host</label>
+            <defaultValue>admin.plandalf.dev</defaultValue>
+            <helpText>Enter a subdomain of plandalf.dev without a protocol, port or path. Deadline timers need your shop's own Plandalf host.</helpText>
+        </input-field>
+        <input-field type="single-select">
+            <name>mode</name>
+            <options>
+                <option><id>live</id><name>Live</name></option>
+                <option><id>test</id><name>Test</name></option>
+            </options>
+            <defaultValue>live</defaultValue>
+            <label>Default mode</label>
+            <helpText>Add your site's address in Plandalf under Settings &gt; Advanced &gt; Test domains and connect a Stripe test account. Without both the checkout is live even when you choose Test.</helpText>
+        </input-field>
+        <input-field type="bool">
+            <name>sitewide</name>
+            <defaultValue>false</defaultValue>
+            <label>Load on every page</label>
+        </input-field>
+    </card>
+</config>

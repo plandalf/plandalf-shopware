@@ -1,0 +1,42 @@
+{
+    "name": "plandalf/shopware-plandalf",
+    "description": "Plandalf Checkouts and Deadline timers for Shopping Experiences",
+    "type": "shopware-platform-plugin",
+    "version": "1.0.0",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Plandalf",
+            "homepage": "https://plandalf.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.2 <8.6",
+        "shopware/core": "~6.6.10.0 || ~6.7.0",
+        "shopware/storefront": "~6.6.10.0 || ~6.7.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Plandalf\\Checkout\\": "src/"
+        }
+    },
+    "extra": {
+        "shopware-plugin-class": "Plandalf\\Checkout\\PlandalfCheckout",
+        "label": {
+            "en-GB": "Plandalf Checkout",
+            "de-DE": "Plandalf Checkout"
+        },
+        "description": {
+            "en-GB": "Add a Buy button, show a Checkout on the page or display a Deadline timer in Shopping Experiences. Choose a Plandalf host and default mode for each sales channel.",
+            "de-DE": "Fügen Sie in Erlebniswelten einen Kaufbutton, einen Checkout oder einen Countdown-Timer ein. Wählen Sie den Plandalf-Host und den Standardmodus für jeden Verkaufskanal."
+        },
+        "manufacturerLink": {
+            "en-GB": "https://plandalf.com",
+            "de-DE": "https://plandalf.com"
+        },
+        "supportLink": {
+            "en-GB": "https://plandalf.com/docs/help/troubleshooting",
+            "de-DE": "https://plandalf.com/docs/help/troubleshooting"
+        }
+    }
+}

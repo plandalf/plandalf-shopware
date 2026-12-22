@@ -1,0 +1,10 @@
+services:
+    Plandalf\Checkout\Storefront:
+        arguments: ['@request_stack']
+        tags:
+            - { name: twig.extension }
+            - {
+                  name: kernel.event_listener,
+                  event: Shopware\Core\System\SystemConfig\Event\BeforeSystemConfigChangedEvent,
+                  method: validate,
+              }

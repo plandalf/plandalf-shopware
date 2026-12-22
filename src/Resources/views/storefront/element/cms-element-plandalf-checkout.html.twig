@@ -1,0 +1,4 @@
+{% set pd = plandalf_fields(element.translated.config ?? element.config, config('PlandalfCheckout.config.mode')) %}
+{% if pd %}
+    <div data-plandalf-mount="{{ pd.slug }}" data-plandalf-mode="{{ pd.mode }}" style="isolation: isolate"></div>
+{% endif %}

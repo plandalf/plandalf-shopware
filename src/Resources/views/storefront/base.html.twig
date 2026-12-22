@@ -1,0 +1,7 @@
+{% sw_extends '@Storefront/storefront/base.html.twig' %}
+
+{% block base_body_script %}
+    {{ parent() }}
+    {% set sdk = plandalf_sdk(config('PlandalfCheckout.config.host'), config('PlandalfCheckout.config.sitewide')) %}
+    {% if sdk %}<script async src="{{ sdk }}"></script>{% endif %}
+{% endblock %}

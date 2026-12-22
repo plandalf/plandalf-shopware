@@ -1,0 +1,4 @@
+{% set pd = plandalf_fields(element.translated.config ?? element.config, config('PlandalfCheckout.config.mode')) %}
+{% if pd %}
+    <div data-plandalf-promo="{{ pd.slug }}" data-plandalf-frame="{{ pd.show }}"></div>
+{% endif %}

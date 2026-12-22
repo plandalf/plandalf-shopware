@@ -1,0 +1,6 @@
+{% set pd = plandalf_fields(element.translated.config ?? element.config, config('PlandalfCheckout.config.mode')) %}
+{% if pd %}
+    <div class="text-{{ pd.align }} py-3">
+        <button type="button" class="btn btn-primary" data-plandalf-present="{{ pd.slug }}" data-plandalf-mode="{{ pd.mode }}" data-plandalf-frame="{{ pd.open }}"{% if pd.size != '' %} data-plandalf-size="{{ pd.size }}"{% endif %}{% if pd.timer %} data-plandalf-apply-promo="{{ pd.timer }}"{% endif %}>{{ pd.label }}</button>
+    </div>
+{% endif %}

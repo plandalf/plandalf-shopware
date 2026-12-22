@@ -1,0 +1,10 @@
+{
+  "base": "/bundles/plandalfcheckout/administration/",
+  "entryPoints": {
+    "plandalf-checkout": {
+      "js": ["/bundles/plandalfcheckout/administration/js/plandalf-checkout.js"],
+      "css": [], "dynamic": [], "preload": [], "legacy": false
+    }
+  },
+  "legacy": false, "metadatas": {}, "viteServer": null
+}
